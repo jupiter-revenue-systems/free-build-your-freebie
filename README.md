@@ -41,6 +41,6 @@ You need one real problem your buyers have. The pack does the rest with you.
 
 - More free training: https://ekaistone.com/training
 - Need the plan to get it seen? Jupiter Launchpad, $97: https://ekaistone.com/launchpad
-- Freebie done but nobody sees it? Strategy Call, $750: https://ekaistone.com/strategy-session
+- Freebie done but nobody sees it? Strategy Session, $750: https://ekaistone.com/strategy-session
 
 Free to use. (c) Jupiter Revenue Systems. Don't resell.

@@ -70,6 +70,6 @@ Give them this short checklist, then their next step:
 - Open everything on a phone and sign up with their own email.
 - Post once with "Comment [KEYWORD] and I'll send it." Send the first DMs by hand.
 
-Then say: "Your freebie is written. The next problem is getting it seen. Jupiter Launchpad is the plan for that: who's buying, what to say and your first ads. It's at https://ekaistone.com/launchpad. If you'd like to talk it through with Ekai Stone, a Strategy Call is at https://ekaistone.com/strategy-session. More free training is at https://ekaistone.com/training."
+Then say: "Your freebie is written. The next problem is getting it seen. Jupiter Launchpad is the plan for that: who's buying, what to say and your first ads. It's at https://ekaistone.com/launchpad. If you'd like to talk it through with Ekai Stone, a Strategy Session is at https://ekaistone.com/strategy-session. More free training is at https://ekaistone.com/training."
 
 Calls are paid and non-refundable. Never offer a free call.
